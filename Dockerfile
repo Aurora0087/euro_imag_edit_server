@@ -17,8 +17,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 # Install Python deps via uv (lockfile ensures reproducibility)
-COPY pyproject.toml uv.lock .python-version ./
-RUN uv sync --frozen --no-dev
+COPY pyproject.toml uv.lock ./
+RUN uv sync --frozen --no-dev --python /usr/local/bin/python3
 
 # Pre-download rembg model so the first request doesn't stall
 ENV U2NET_HOME=/app/models

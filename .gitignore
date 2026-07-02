@@ -5,7 +5,6 @@ __pycache__/
 
 # uv / virtualenv
 .venv/
-.python-version
 
 # Environment & secrets
 .env
