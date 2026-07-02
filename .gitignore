@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# uv / virtualenv
+.venv/
+.python-version
+
+# Environment & secrets
+.env
+.env.*
+
+# rembg model cache
+models/
+
+# Test / debug scripts
+test_s3.py
+
+# Editor
+.DS_Store
