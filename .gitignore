@@ -1,20 +1,16 @@
-# Python
-__pycache__/
-*.py[cod]
-*.pyo
-
-# uv / virtualenv
-.venv/
+# Build output
+build/
+CMakeFiles/
+CMakeCache.txt
 
 # Environment & secrets
 .env
 .env.*
 
-# rembg model cache
-models/
-
-# Test / debug scripts
-test_s3.py
+# isnet-general-use.onnx (~170MB) exceeds GitHub's size limit — fetched at
+# Docker build time instead (see Dockerfile). palm_detection_full.onnx and
+# hand_landmark_full.onnx are small enough to commit directly.
+models/isnet-general-use.onnx
 
 # Editor
 .DS_Store
